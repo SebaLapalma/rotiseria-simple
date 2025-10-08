@@ -96,7 +96,7 @@ export default function RotiseriaApp() {
     { id: 3, nombre: 'Cuarto de Pollo', precio: 2500, categoria: 'Pollos', imagen: 'https://images.unsplash.com/photo-1592686092916-672fa9e86866?w=400&h=300&fit=crop' },
     { id: 4, nombre: 'Empanadas de Carne (docena)', precio: 6000, categoria: 'Empanadas', imagen: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop' },
     { id: 5, nombre: 'Empanadas de Pollo (docena)', precio: 6000, categoria: 'Empanadas', imagen: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop' },
-    { id: 6, nombre: 'Empanadas de Jamón y Queso (docena)', precio: 6500, categoria: 'Empanadas', imagen: 'https://images.unsplash.com/photo-1601050690117-e2c57975c0f2?w=400&h=300&fit=crop' },
+    { id: 6, nombre: 'Empanadas de Jamón y Queso (docena)', precio: 6500, categoria: 'Empanadas', imagen: 'https://images.unsplash.com/photo-1679310249395-ae267ae0d273?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' },
     { id: 7, nombre: 'Papas Fritas Porción', precio: 2000, categoria: 'Guarniciones', imagen: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&h=300&fit=crop' },
     { id: 8, nombre: 'Ensalada Rusa', precio: 2500, categoria: 'Guarniciones', imagen: 'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?w=400&h=300&fit=crop' },
     { id: 9, nombre: 'Matambre a la Pizza', precio: 9500, categoria: 'Especialidades', imagen: 'https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=300&fit=crop' },
